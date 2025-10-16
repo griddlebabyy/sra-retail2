@@ -27,12 +27,12 @@ const Inventory = () => {
 
   // Get unique categories and conditions for filters
   const categories = useMemo(() => {
-    const cats = [...new Set(allItems.map(item => item.category).filter(Boolean))]
+    const cats = [...new Set(allItems.map(item => item.category).filter(Boolean))] as string[]
     return cats.sort()
   }, [allItems])
 
   const conditions = useMemo(() => {
-    const conds = [...new Set(allItems.map(item => item.condition).filter(Boolean))]
+    const conds = [...new Set(allItems.map(item => item.condition).filter(Boolean))] as string[]
     return conds.sort()
   }, [allItems])
 

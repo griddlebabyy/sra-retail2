@@ -51,14 +51,18 @@ const ItemDetail = () => {
     }).format(price)
   }
 
-  const getImageUrl = (imageUrl?: string) => {
-    if (!imageUrl) return null
+  const getImageUrl = (imageUrl?: string | null): string | undefined => {
+    if (!imageUrl) return undefined
     
     if (imageUrl.startsWith('http')) {
       return imageUrl
     }
     
     return `${import.meta.env.VITE_SUPABASE_URL}/storage/v1/object/public/items/${imageUrl}`
+  }
+
+  const getAltText = (altText: string | null | undefined, fallback: string | null | undefined): string => {
+    return altText || fallback || ''
   }
 
   // Get all images for the item, sorted by primary status and sort order
@@ -135,7 +139,7 @@ const ItemDetail = () => {
                 <div className="main-image">
                   <img 
                     src={getImageUrl(allImages[selectedImageIndex].image_url)} 
-                    alt={allImages[selectedImageIndex].alt_text || item.name}
+                    alt={getAltText(allImages[selectedImageIndex].alt_text, item.name)}
                     className="item-image"
                   />
                 </div>
@@ -150,7 +154,7 @@ const ItemDetail = () => {
                       >
                         <img 
                           src={getImageUrl(image.image_url)} 
-                          alt={image.alt_text || item.name}
+                          alt={getAltText(image.alt_text, item.name)}
                         />
                       </button>
                     ))}

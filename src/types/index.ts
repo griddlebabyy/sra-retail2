@@ -2,7 +2,7 @@ export interface ItemImage {
   id: string
   item_id: string
   image_url: string
-  alt_text?: string
+  alt_text?: string | null
   sort_order: number
   is_primary: boolean
   created_at: string

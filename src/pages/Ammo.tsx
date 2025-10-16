@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import { supabase } from '../lib/supabase'
-import { Item, ItemImage } from '../types'
+import { Item } from '../types'
 import ItemCard from '../components/ItemCard'
 import './Inventory.css'
 
