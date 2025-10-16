@@ -1,0 +1,132 @@
+# Inventory Data Input Template
+# Fill out the information for each item below
+# Each item should be separated by a line of dashes
+# Images will be automatically loaded from the images/guns/[ITEM_NAME]/ folder
+
+================================================================================
+ITEM 1
+================================================================================
+
+# Basic Information
+NAME: Glock 17L
+CATEGORY: Pistol
+MANUFACTURER: Glock
+MODEL: G17L
+CALIBER: 9mm
+CONDITION: New
+SKU: GLK-G17L
+UPC: [Optional UPC code]
+
+# Pricing
+PRICE: 620.00
+MSRP: 
+
+# Specifications
+ACTION: Striker
+CAPACITY: 17+1
+
+# Description
+DESCRIPTION: Long slide version of the Glock 17 with extended barrel for enhanced accuracy and velocity.
+
+# Tags (comma-separated, no spaces after commas)
+TAGS: LE,MIL,GOV
+
+# Image Folder Name (should match folder in images/guns/)
+IMAGE_FOLDER: G17L
+
+# Primary Image Number (1-4, which image should be the main one)
+PRIMARY_IMAGE: 1
+
+================================================================================
+ITEM 2
+================================================================================
+
+NAME: Glock 43
+CATEGORY: Pistol
+MANUFACTURER: Glock
+MODEL: G43
+CALIBER: 9mm
+CONDITION: New
+SKU: GLK-G43
+UPC: 
+
+PRICE: 450.00
+MSRP: 
+
+ACTION: Striker
+CAPACITY: 6+1
+
+DESCRIPTION: Compact single-stack 9mm pistol designed for concealed carry and personal defense.
+
+TAGS: LE,MIL
+
+IMAGE_FOLDER: G43
+PRIMARY_IMAGE: 1
+
+================================================================================
+ITEM 3
+================================================================================
+
+NAME: Glock 43X
+CATEGORY: Pistol
+MANUFACTURER: Glock
+MODEL: G43X
+CALIBER: 9mm
+CONDITION: New
+SKU: GLK-G43X
+UPC: 
+
+PRICE: 540.00
+MSRP: 
+
+ACTION: Striker
+CAPACITY: 10+1
+
+DESCRIPTION: Enhanced version of the G43 with extended grip and higher capacity while maintaining compact size.
+
+TAGS: LE,MIL
+
+IMAGE_FOLDER: G43X
+PRIMARY_IMAGE: 1
+
+================================================================================
+ITEM 4
+================================================================================
+
+NAME: Glock 49
+CATEGORY: Pistol
+MANUFACTURER: Glock
+MODEL: G49
+CALIBER: 9mm
+CONDITION: New
+SKU: GLK-G49
+UPC: 
+
+PRICE: 600.00
+MSRP:
+
+ACTION: Striker
+CAPACITY: 15+1
+
+DESCRIPTION: Full-size pistol with modular design and enhanced ergonomics for professional use.
+
+TAGS: LE,MIL,GOV
+
+IMAGE_FOLDER: G49
+PRIMARY_IMAGE: 1
+
+================================================================================
+
+# INSTRUCTIONS:
+# 1. Fill out all the information above for each item
+# 2. Make sure the IMAGE_FOLDER name matches exactly with the folder name in images/guns/
+# 3. Set PRIMARY_IMAGE to the number (1-4) of the image you want as the main image
+# 4. Save this file and run the bulk upload script
+# 5. The script will automatically upload all images to Supabase Storage
+# 6. All items and their images will be added to the database
+
+# NOTES:
+# - Leave UPC blank if you don't have it
+# - Tags should be comma-separated without spaces
+# - Prices should be in decimal format (e.g., 649.99)
+# - Make sure all image files (1.png, 2.png, 3.png, 4.png) exist in each gun folder

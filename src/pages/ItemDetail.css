@@ -1,0 +1,273 @@
+.item-detail {
+  min-height: 100vh;
+  padding: 2rem 0;
+}
+
+.item-detail-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.item-image-section {
+  position: sticky;
+  top: 2rem;
+}
+
+.image-gallery {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.main-image {
+  width: 100%;
+}
+
+.item-image {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border: 1px solid #DDD;
+  border-radius: 6px;
+}
+
+.image-thumbnails {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.thumbnail {
+  width: 80px;
+  height: 80px;
+  border: 2px solid transparent;
+  border-radius: 4px;
+  overflow: hidden;
+  cursor: pointer;
+  background: none;
+  padding: 0;
+  transition: border-color 0.2s ease;
+}
+
+.thumbnail:hover {
+  border-color: #CCC;
+}
+
+.thumbnail.active {
+  border-color: #222;
+}
+
+.thumbnail img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.image-placeholder {
+  width: 100%;
+  height: 400px;
+  background: #F8F8F8;
+  border: 1px solid #DDD;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #999;
+  font-size: 1rem;
+  text-align: center;
+}
+
+.item-info-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.breadcrumb {
+  margin-bottom: 1rem;
+}
+
+.breadcrumb a {
+  color: #666;
+  text-decoration: none;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.breadcrumb a:hover {
+  color: #222;
+  text-decoration: underline;
+}
+
+.item-title {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 2rem;
+  font-weight: 600;
+  line-height: 1.2;
+  margin: 0;
+  color: #222;
+}
+
+.item-manufacturer {
+  font-size: 1.125rem;
+  color: #666;
+  margin: 0;
+  font-weight: 500;
+}
+
+.item-price-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1rem 0;
+  border-top: 1px solid #EEE;
+  border-bottom: 1px solid #EEE;
+}
+
+.price {
+  font-weight: 600;
+  font-size: 1.5rem;
+  font-variant-numeric: tabular-nums;
+  color: #222;
+}
+
+.msrp {
+  font-size: 1rem;
+  color: #999;
+  text-decoration: line-through;
+}
+
+.item-details-grid {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.detail-row {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 1rem;
+  align-items: center;
+}
+
+.detail-label {
+  font-weight: 500;
+  color: #666;
+  font-size: 0.875rem;
+}
+
+.detail-value {
+  color: #222;
+  font-weight: 500;
+}
+
+.item-tags {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.tags-label {
+  font-weight: 500;
+  color: #666;
+  font-size: 0.875rem;
+}
+
+.tags-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.tag {
+  display: inline-block;
+  padding: 0.25rem 0.5rem;
+  background: #F0F0F0;
+  border: 1px solid #DDD;
+  border-radius: 3px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #666;
+}
+
+.item-description {
+  padding-top: 1rem;
+  border-top: 1px solid #EEE;
+}
+
+.item-description h3 {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 1.25rem;
+  margin-bottom: 0.75rem;
+  color: #222;
+}
+
+.description {
+  line-height: 1.6;
+  color: #444;
+  margin: 0;
+}
+
+.item-actions {
+  display: flex;
+  gap: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid #EEE;
+  margin-top: auto;
+}
+
+.loading-state,
+.error-state {
+  text-align: center;
+  padding: 3rem 1rem;
+  color: #666;
+}
+
+.error-state h2 {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: #222;
+}
+
+.error-state p {
+  margin-bottom: 2rem;
+}
+
+@media (max-width: 768px) {
+  .item-detail-content {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  
+  .item-image-section {
+    position: static;
+  }
+  
+  .item-image,
+  .image-placeholder {
+    height: 300px;
+  }
+  
+  .thumbnail {
+    width: 60px;
+    height: 60px;
+  }
+  
+  .item-title {
+    font-size: 1.75rem;
+  }
+  
+  .detail-row {
+    grid-template-columns: 1fr;
+    gap: 0.25rem;
+  }
+  
+  .item-actions {
+    flex-direction: column;
+  }
+}
+

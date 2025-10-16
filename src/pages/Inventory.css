@@ -1,0 +1,113 @@
+.inventory {
+  min-height: 100vh;
+  padding: 2rem 0;
+}
+
+.inventory-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.inventory-header h1 {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  color: #222;
+}
+
+.inventory-subtitle {
+  font-size: 1.125rem;
+  color: #666;
+  margin: 0;
+}
+
+.loading-state {
+  text-align: center;
+  padding: 3rem 1rem;
+  color: #666;
+}
+
+.load-more {
+  text-align: center;
+  margin-top: 3rem;
+  padding: 2rem 0;
+}
+
+.load-more button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 4rem 2rem;
+  color: #666;
+}
+
+.empty-state h2 {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 2rem;
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.empty-state p {
+  font-size: 1.125rem;
+  margin-bottom: 1rem;
+  line-height: 1.6;
+}
+
+.empty-state-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+
+.inventory-stats {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #666;
+  font-style: italic;
+}
+
+.error-state {
+  text-align: center;
+  padding: 3rem 1rem;
+  color: #dc2626;
+}
+
+@media (max-width: 768px) {
+  .inventory {
+    padding: 1rem 0;
+  }
+  
+  .inventory-header {
+    margin-bottom: 2rem;
+  }
+  
+  .inventory-header h1 {
+    font-size: 2rem;
+  }
+  
+  .empty-state {
+    padding: 3rem 1rem;
+  }
+  
+  .empty-state h2 {
+    font-size: 1.75rem;
+  }
+  
+  .empty-state-actions {
+    flex-direction: column;
+    align-items: center;
+    gap: 0.75rem;
+  }
+  
+  .empty-state-actions .btn {
+    width: 100%;
+    max-width: 200px;
+  }
+}
+
